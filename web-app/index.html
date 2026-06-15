@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalSEO AI — AI SEO Blog & Content Cluster Generator</title>
+  <meta name="description" content="Generate SEO blog outlines, long-form pillar blogs, supporting blog topics, keyword intent maps, and internal linking plans for local business websites." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2310b981'/><text x='50' y='70' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>🔍</text></svg>" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">LS</span>
+        <span class="brand-name">LocalSEO <span class="grad-text">AI</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#how">How it works</a>
+        <a href="#generator">Generator</a>
+        <a href="#sample">Sample</a>
+        <a href="#features">Features</a>
+        <a href="#generator" class="btn btn-primary btn-sm">Generate Blog Pack</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="pill">🔍 AI SEO Blog &amp; Content Cluster Generator</span>
+        <h1 class="hero-title">AI SEO Blog &amp; Content Cluster <span class="grad-text">Generator</span></h1>
+        <p class="hero-sub">
+          Generate SEO blog outlines, long-form pillar blogs, supporting blog topics,
+          keyword intent maps, and internal linking plans for business websites.
+        </p>
+        <div class="hero-cta">
+          <a href="#generator" class="btn btn-primary btn-lg">Generate SEO Blog Pack</a>
+          <a href="#sample" class="btn btn-ghost btn-lg">View Sample Output</a>
+        </div>
+        <p class="trust-line">Built for clinics, salons, spas, coaching institutes, agencies, restaurants, and local services.</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="mock-card">
+          <div class="mock-head">
+            <span class="dot-w red"></span><span class="dot-w yellow"></span><span class="dot-w green"></span>
+            <span class="mock-title">Generated SEO Pack</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-tag">Pillar blog</div>
+            <p class="mock-h">Best Dental Clinic in Bangalore: Services, Cost, and What to Expect</p>
+            <div class="mock-tag">Supporting cluster</div>
+            <div class="mock-pill-row">
+              <span class="mock-pill">Implant Cost</span><span class="mock-pill">Teeth Whitening</span>
+              <span class="mock-pill">Root Canal</span><span class="mock-pill">How Often to Visit</span>
+            </div>
+            <div class="mock-cta">Book a dental consultation today →</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>Three steps to a full content cluster</h2>
+        <p class="section-sub">No SEO experience needed. Describe the business and get a complete, structured blog plan.</p>
+      </div>
+      <div class="steps">
+        <div class="step-card"><div class="step-num">1</div><h3>Describe the business</h3><p>Add the business, city, services, primary keyword, intent, goal, and tone. Empty fields get smart defaults.</p></div>
+        <div class="step-card"><div class="step-num">2</div><h3>AI builds the cluster</h3><p>Keyword strategy, pillar outline, a publish-ready draft, supporting outlines, and an internal-linking plan.</p></div>
+        <div class="step-card"><div class="step-num">3</div><h3>Write &amp; rank</h3><p>Copy any section into your CMS, follow the outline, and publish content that ranks locally.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GENERATOR ===================== -->
+  <section class="section section-alt" id="generator">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Generator</span>
+        <h2>Generate your SEO blog pack</h2>
+        <p class="section-sub">Fill in what you know, then hit <strong>Generate SEO Blog Pack</strong>.</p>
+      </div>
+
+      <div class="gen-grid">
+        <!-- FORM -->
+        <form class="form-card" id="seoForm" autocomplete="off">
+          <h3>SEO brief</h3><p class="fc-sub">Describe the business and target keyword.</p>
+
+          <div class="field">
+            <label for="businessName">Business Name <span class="req">*</span></label>
+            <input type="text" id="businessName" placeholder="e.g. CarePlus Dental Clinic" />
+            <div class="err">Please fill this field</div>
+          </div>
+          <div class="field">
+            <label for="businessType">Business Type <span class="req">*</span></label>
+            <select id="businessType">
+              <option value="">Select type…</option>
+              <option>Clinic</option><option>Salon</option><option>Cafe</option><option>Spa</option>
+              <option>Coaching Institute</option><option>Agency</option><option>SaaS</option>
+              <option>Local Service</option><option>Restaurant</option><option>Fitness Center</option>
+            </select>
+            <div class="err">Please choose an option</div>
+          </div>
+          <div class="field">
+            <label for="location">Location / City</label>
+            <input type="text" id="location" placeholder="e.g. Bangalore" />
+          </div>
+          <div class="field">
+            <label for="services">Main Services <span class="req">*</span> <span class="hint">(comma separated)</span></label>
+            <textarea id="services" rows="2" placeholder="e.g. Dental checkups, braces, implants, whitening, root canal"></textarea>
+            <div class="err">Please fill this field</div>
+          </div>
+          <div class="field">
+            <label for="audience">Target Audience</label>
+            <input type="text" id="audience" placeholder="e.g. Families & professionals in Bangalore" />
+          </div>
+          <div class="field">
+            <label for="primaryKeyword">Primary Keyword</label>
+            <input type="text" id="primaryKeyword" placeholder="e.g. best dental clinic in Bangalore" />
+          </div>
+          <div class="field">
+            <label for="secondaryKeywords">Secondary Keywords <span class="hint">(comma separated)</span></label>
+            <textarea id="secondaryKeywords" rows="2" placeholder="e.g. dental implants Bangalore, teeth whitening Bangalore"></textarea>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="intent">Search Intent</label>
+              <select id="intent"><option>Informational</option><option selected>Local</option><option>Commercial</option><option>Transactional</option></select>
+            </div>
+            <div class="field"><label for="goal">Content Goal</label>
+              <select id="goal"><option>Get Leads</option><option>Build Trust</option><option>Rank on Google</option><option>Educate Customers</option><option>Promote Services</option></select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="tone">Brand Tone</label>
+              <select id="tone"><option>Professional</option><option>Helpful</option><option>Friendly</option><option>Expert</option><option>Simple</option><option>Trustworthy</option></select>
+            </div>
+            <div class="field"><label for="supportCount">Supporting Blogs</label>
+              <select id="supportCount"><option>3</option><option>4</option><option selected>5</option></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cta">Main CTA</label>
+            <input type="text" id="cta" list="ctaList" placeholder="e.g. Book a consultation today" />
+            <datalist id="ctaList"><option value="Book Consultation"></option><option value="Contact Us"></option><option value="Visit Today"></option><option value="Get Quote"></option></datalist>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg full">Generate SEO Blog Pack</button>
+            <button type="button" class="btn btn-ghost" id="sampleBtn">✨ Try CarePlus Dental Example</button>
+            <button type="button" class="btn btn-text" id="clearBtn">Clear form</button>
+          </div>
+        </form>
+
+        <!-- OUTPUT -->
+        <div class="output-wrap" id="seoOut"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SAMPLE ===================== -->
+  <section class="section" id="sample">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Sample business</span>
+        <h2>See it in action — CarePlus Dental Clinic</h2>
+        <p class="section-sub">Business Type: Dental Clinic · Location: Bangalore · Tone: Professional, helpful, trustworthy</p>
+      </div>
+      <div class="sample-card">
+        <div class="sample-grid">
+          <div>
+            <div class="sample-fact"><b>Business</b><span>CarePlus Dental Clinic</span></div>
+            <div class="sample-fact"><b>Type</b><span>Dental Clinic</span></div>
+            <div class="sample-fact"><b>Location</b><span>Bangalore</span></div>
+            <div class="sample-fact"><b>Services</b><span>Checkups, cleaning, braces, implants, whitening, root canal</span></div>
+            <div class="sample-fact"><b>Primary keyword</b><span>Best dental clinic in Bangalore</span></div>
+            <div class="sample-fact"><b>CTA</b><span>Book a dental consultation today</span></div>
+          </div>
+          <div>
+            <div class="sample-quote"><div class="sq-tag">Sample pillar blog</div><p>"Best Dental Clinic in Bangalore: Services, Cost, and What to Expect"</p></div>
+            <div class="sample-fact" style="display:block;border:none;padding-bottom:0"><b>Sample supporting blogs</b></div>
+            <ol class="sample-list">
+              <li>Dental Implant Cost in Bangalore: Complete Guide</li>
+              <li>Teeth Whitening in Bangalore: Is It Safe and Worth It?</li>
+              <li>How Often Should You Visit a Dentist?</li>
+              <li>Root Canal Treatment in Bangalore: Process, Cost, and Recovery</li>
+              <li>How to Choose the Right Dentist in Bangalore</li>
+            </ol>
+            <button class="btn btn-primary full" id="sampleBtn2">Generate this sample ↑</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES ===================== -->
+  <section class="section section-alt" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2>Everything in one SEO blog pack</h2>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card"><div class="feature-ico">🔑</div><h3>Keyword Strategy</h3><p>Primary, secondary, and local keywords mapped to intent and content purpose — in a clean table.</p></div>
+        <div class="feature-card"><div class="feature-ico">🗂️</div><h3>Content Cluster Plan</h3><p>One pillar blog plus 3–5 supporting topics, each with a target keyword and internal link.</p></div>
+        <div class="feature-card"><div class="feature-ico">🏛️</div><h3>Pillar Blog Outline</h3><p>SEO title, meta description, slug, H1, full H2/H3 structure, FAQs, and CTA.</p></div>
+        <div class="feature-card"><div class="feature-ico">📝</div><h3>Long-Form Draft</h3><p>A publish-ready blog draft: intro, services, local mentions, FAQs, and a final CTA.</p></div>
+        <div class="feature-card"><div class="feature-ico">🔗</div><h3>Internal Linking Plan</h3><p>A source → link-to → anchor → purpose table that builds topical authority.</p></div>
+        <div class="feature-card"><div class="feature-ico">📍</div><h3>Local SEO Suggestions</h3><p>City + service keywords, nearby phrases, local CTAs, and Google-friendly tips.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROMPT LOGIC ===================== -->
+  <section class="section" id="logic">
+    <div class="container">
+      <div class="logic-card">
+        <div class="logic-text">
+          <span class="eyebrow">Prompt logic</span>
+          <h2>How the system builds a ranking cluster</h2>
+          <p>The AI uses your <strong>business, city, services, primary keyword, intent, and goal</strong> to build a pillar + supporting cluster that targets local searches and guides readers toward your CTA.</p>
+          <ul class="logic-list">
+            <li><strong>Hub &amp; spoke</strong> — one pillar, several supporting blogs, all interlinked.</li>
+            <li><strong>Service + location targeting</strong> — every page pairs a service with the city.</li>
+            <li><strong>Natural keywords</strong> — used in titles, H1s, and FAQs, never stuffed.</li>
+            <li><strong>Honest by design</strong> — costs are shown as approximate ranges, never fake quotes.</li>
+          </ul>
+        </div>
+        <div class="logic-flow">
+          <div class="flow-item">Business &amp; City</div>
+          <div class="flow-item">Services &amp; Keywords</div>
+          <div class="flow-item">Intent &amp; Goal</div>
+          <div class="flow-item">Tone &amp; CTA</div>
+          <div class="flow-arrow">↓</div>
+          <div class="flow-result">Pillar + Supporting SEO Cluster</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">LS</span>
+        <div><strong>LocalSEO AI</strong> — AI SEO Blog &amp; Content Cluster Generator<br />
+          <span class="muted">Built using AI prompt engineering and modern website tools.</span></div>
+      </div>
+      <div class="footer-links">
+        <a href="#how">How it works</a><a href="#generator">Generator</a><a href="#features">Features</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" hidden>Copied successfully! ✓</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
